@@ -73,8 +73,9 @@
 
 <!--<div align="center"> <img src="https://github.com/Kiyoshi8/Kiyoshi8/blob/main/Facebook Event Cover 1920x1080_cyberpunk px (3).png"> </div>-->
 
-<div align="center"> <img src="https://github.com/Kiyoshi8/Kiyoshi8/blob/main/wallpaper_xavier_elf.png"> </div>
+<!--<div align="center"> <img src="https://github.com/Kiyoshi8/Kiyoshi8/blob/main/wallpaper_xavier_elf.png"> </div>-->
 
+<div align="center"> <img src="https://github.com/Kiyoshi8/Kiyoshi8/blob/main/wallpaer_dec202026.png"> </div>
 
 <!--<div align="center"> <img src="https://github.com/Kiyoshi8/Kiyoshi8/blob/main/testing4 (2).gif"> </div>-->
 
